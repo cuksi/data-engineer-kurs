@@ -28,7 +28,7 @@
      - Folder Domaci 11.1 contains homework from class that is inisde Folder: Nedelja 06 - cas 21 
   ### Databricks (Spark) homework
      - Folder Domaci 11.2 contains homework from class that is inisde Folder: Nedelja 06 - cas 24  
-    - Folder Domaci 12.1 contains homework from class that is inisde Folder: Nedelja 07 - cas 25  
+     - Folder Domaci 12.1 contains homework from class that is inisde Folder: Nedelja 07 - cas 25  
 
 ## Folder Predavanja
 This folder contains all work and exercises from live clases.
