@@ -26,7 +26,7 @@
      - Folder Domaci 10.1 contains homework from class that is inisde Folder: Nedelja 05 - cas 19 
      - Folder Domaci 10.2 contains homework from class that is inisde Folder: Nedelja 06 - cas 20 
      - Folder Domaci 11.1 contains homework from class that is inisde Folder: Nedelja 06 - cas 21 
-  ### Databricks (Spark) homework
+  ### Spark and Databricks platform homework
      - Folder Domaci 11.2 contains homework from class that is inisde Folder: Nedelja 06 - cas 24  
      - Folder Domaci 12.1 contains homework from class that is inisde Folder: Nedelja 07 - cas 25  
      - Folder Domaci 12.1 contains homework from class that is inisde Folder: Nedelja 07 - cas 26  
@@ -154,10 +154,27 @@ This folder contains all work and exercises from live clases.
 #### Folder Nedelja 06 - cas 23  
     Topics that was mentioned in Folder Nedelja 06 - cas 23 are:
             - ETL Pipeline test ( https://github.com/cuksi/nss-pipeline )
-### Databricks (Spark)
+### Spark and Databricks platform
 #### Folder Nedelja 06 - cas 24  
     Topics that was mentioned in Folder Nedelja 06 - cas 24 are:
             - Introduction to Databicks Platform :
-                - Catalog, Schema, Tables, Views, Volumes
-                - Catalog Explorer, Compute, Marketplace, Dashbords, SQL Editor, Queries
-            - Introduction to Spark
+                - Lakehouse: Workspace, Catalog, Compute
+                - SQL Editor, Unity Catalog (catalog.schema.object), Volume, Metadate (information_schema)  
+                - Lineage (origin of data), System tables (query, billing, warehouse)
+                - Notebook (SQL + Python, Spark DataFrame)
+            - Introduction to Spark:
+                - spark.table, spark.sql
+                - toPandas(), read_files, _metadata
+#### Folder Nedelja 07 - cas 25  
+    Topics that was mentioned in Folder Nedelja 07 - cas 25 are:
+            - Connecting Git with Databricks (pull, commit, push, confilcts)
+            - Databricks types of Compute
+            - Databricks notebooks languages
+            - Differences Pandas between Spark and their DataFrame
+            - Databricks Delta (format type)
+#### Folder Nedelja 07 - cas 26  
+    Topics that was mentioned in Folder Nedelja 07 - cas 26 are:
+            - Creating of View and TempView  
+            - SQL Warehouse settings (Cluster size, Auto stop, Scaling: min/max clusters)  
+            - Delta (Parquet + transaction log)
+            - Databricks commands RESTORE and EXPLAIN
