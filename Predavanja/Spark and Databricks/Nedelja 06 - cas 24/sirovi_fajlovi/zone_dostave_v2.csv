@@ -1,0 +1,53 @@
+location_id,region,zone
+1,Beograd,Stari grad
+2,Beograd,Dorćol
+3,Beograd,Vračar
+4,Beograd,Savski venac
+5,Beograd,Dedinje
+6,Beograd,Palilula
+7,Beograd,Karaburma
+8,Beograd,Zvezdara
+9,Beograd,Mirijevo
+10,Beograd,Voždovac
+11,Beograd,Banjica
+12,Beograd,Čukarica
+13,Beograd,Banovo brdo
+14,Beograd,Rakovica
+15,Beograd,Novi Beograd
+16,Beograd,Bežanijska kosa
+17,Beograd,Zemun
+18,Beograd,Batajnica
+19,Beograd,Aerodrom Nikola Tesla
+20,Novi Sad,Liman
+21,Novi Sad,Grbavica
+22,Novi Sad,Detelinara
+23,Novi Sad,Novo naselje
+24,Novi Sad,Podbara
+25,Novi Sad,Salajka
+26,Novi Sad,Telep
+27,Novi Sad,Adice
+28,Novi Sad,Petrovaradin
+29,Novi Sad,Sremska Kamenica
+30,Novi Sad,Klisa
+31,Novi Sad,Veternik
+32,Niš,Medijana
+33,Niš,Pantelej
+34,Niš,Crveni krst
+35,Niš,Niška Banja
+36,Niš,Duvanište
+37,Niš,Bubanj
+38,Niš,Ledena stena
+39,Niš,Durlan
+40,Niš,Aerodrom Konstantin Veliki
+41,Kragujevac,Stanovo
+42,Kragujevac,Bresnica
+43,Kragujevac,Pivara
+44,Kragujevac,Bagremar
+45,Kragujevac,Erdoglija
+46,Kragujevac,Šumarice
+47,Subotica,Palić
+48,Subotica,Prozivka
+49,Subotica,Novi grad
+50,Subotica,Kertvaroš
+51,Subotica,Aleksandrovo
+52,Beograd,Ledine

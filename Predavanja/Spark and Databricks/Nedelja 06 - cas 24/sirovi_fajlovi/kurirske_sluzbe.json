@@ -1,0 +1,12 @@
+[
+  {
+    "courier_id": 1,
+    "naziv": "Strela",
+    "obecano_vreme_min": 45
+  },
+  {
+    "courier_id": 2,
+    "naziv": "Kompas",
+    "obecano_vreme_min": 45
+  }
+]

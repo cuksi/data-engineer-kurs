@@ -1,0 +1,166 @@
+{
+  "test_vreme": false,
+  "broj_redova": 100400,
+  "broj_dostava": 100000,
+  "broj_duplikata": 400,
+  "broj_zakasnelih_u_fajlu_sledeceg_dana": 1000,
+  "period_od": "2024-01-01 00:04:06",
+  "period_do": "2024-01-31 23:51:52",
+  "greske": {
+    "paketi_null": 2000,
+    "paketi_nula": 1000,
+    "distanca_nula": 600,
+    "distanca_apsurdna": 400,
+    "naknada_negativna": 800,
+    "dropoff_pre_pickup": 500
+  },
+  "silver_broj_redova": 96700,
+  "silver_izbaceno_ukupno": 3700,
+  "broj_zona_v1": 51,
+  "nova_zona_id": 52,
+  "pravila": {
+    "besplatna_dostava_od": 10000,
+    "osnovna_cena": 179,
+    "cena_po_km": 22,
+    "dodatak_po_paketu": 25,
+    "dodatak_aerodrom": 150,
+    "nocna_doplata": 120,
+    "praznicna_doplata": 150,
+    "provizija_kartice_procenat": 1.2,
+    "obecano_vreme_min": {
+      "1": 45,
+      "2": 45
+    },
+    "obecano_vreme_min_v2": {
+      "2": 50
+    }
+  },
+  "sirovo": {
+    "najprometniji_sat": 19,
+    "dostava_u_najprometnijem_satu": 10037,
+    "najprometniji_dan": "2024-01-26",
+    "dostava_najprometnijeg_dana": 3982,
+    "najmirniji_dan": "2024-01-01",
+    "dostava_najmirnijeg_dana": 1180,
+    "redova_u_fajlu_najmirnijeg_dana": 1167,
+    "najveca_naknada": 911.54,
+    "dostave_bez_regiona": 677,
+    "po_placanju": {
+      "1": 57748,
+      "2": 32342,
+      "3": 10310
+    },
+    "prazan_package_count": 2000,
+    "dostava_krace_od_km": 7341,
+    "prosecna_distanca": 8.57,
+    "medijana_distance": 5.83,
+    "prosecna_distanca_ispravna": 6.23
+  },
+  "silver": {
+    "po_gradu": {
+      "Beograd": 53085,
+      "Kragujevac": 7777,
+      "Niš": 10640,
+      "Novi Sad": 19346,
+      "Subotica": 5852
+    },
+    "najprometniji_sat": 19,
+    "dostava_u_najprometnijem_satu": 9707,
+    "najprometniji_dan": "2024-01-26",
+    "najmirniji_dan": "2024-01-01",
+    "prosecno_trajanje_min": 27.3,
+    "prosecno_trajanje_min_po_sluzbi": {
+      "1": 25.3,
+      "2": 30.0
+    },
+    "procenat_kasnih_po_sluzbi": {
+      "1": 8.0,
+      "2": 14.1
+    },
+    "prosecno_trajanje_min_po_vremenu": {
+      "kisa": 29.9,
+      "sneg": 39.4,
+      "suvo": 26.2
+    },
+    "dostava_po_vremenu": {
+      "kisa": 9623,
+      "sneg": 5253,
+      "suvo": 81824
+    },
+    "besplatnih_dostava": 9140,
+    "najveca_stvarna_distanca_km": 27.41,
+    "dostave_u_novu_zonu": 677,
+    "zbir_delivery_id": 4834732086,
+    "zbir_cena_dostave": 29401503.02,
+    "zbir_trajanje_min": 2636665.1
+  },
+  "dnevni": {
+    "do_7": {
+      "bronze_redova": 18295,
+      "dostava": 18229,
+      "silver_redova": 17631,
+      "prosecno_trajanje_min_po_vremenu": {
+        "kisa": 28.8,
+        "suvo": 25.6
+      }
+    },
+    "do_14": {
+      "bronze_redova": 41542,
+      "dostava": 41384,
+      "silver_redova": 39985,
+      "prosecno_trajanje_min_po_vremenu": {
+        "kisa": 28.8,
+        "sneg": 39.6,
+        "suvo": 25.7
+      }
+    },
+    "do_21": {
+      "bronze_redova": 65372,
+      "dostava": 65109,
+      "silver_redova": 62973,
+      "prosecno_trajanje_min_po_vremenu": {
+        "kisa": 30.3,
+        "sneg": 39.4,
+        "suvo": 25.7
+      }
+    },
+    "do_22": {
+      "bronze_redova": 68894,
+      "dostava": 68614,
+      "silver_redova": 66359,
+      "prosecno_trajanje_min_po_vremenu": {
+        "kisa": 30.3,
+        "sneg": 39.4,
+        "suvo": 25.9
+      }
+    }
+  },
+  "vreme": {
+    "broj_redova": 3720,
+    "padavine_mm": {
+      "Beograd": 45.3,
+      "Kragujevac": 55.6,
+      "Niš": 47.0,
+      "Novi Sad": 45.2,
+      "Subotica": 42.2
+    }
+  },
+  "verzije": {
+    "numpy": "2.5.3",
+    "pandas": "3.0.6"
+  },
+  "kontrolni_zbirovi": {
+    "dostave.csv": "1b3104c99e2ad824e804e2190098e7e85558598468fa7c20fcda5a39a30e0307",
+    "dostave.parquet": "d2154841233df2329d08e0b6bb766fa1f4031c739c19d95c03b373b88d538368",
+    "dostave_uzorak.csv": "06b2c3b47f579dced7104df2850c0a63cdaa9332b21c2cb7dd479baeb879e6ea",
+    "generisi.py": "890f22b44734d7cec0e8f587d03235d9853b34d088ea686895a7df61a4847cc5",
+    "kurirske_sluzbe.csv": "aadf45530ec84d2289a048a8718460ff7e0ae206c2582e7adbcf27f7aecff074",
+    "kurirske_sluzbe.json": "c1274d72710c3eb3d667d97a3bfb5cef10fc74cdef1607cd3129baa028a007db",
+    "kurirske_sluzbe_v2.csv": "e84a190f7067e59ec03796c61c11ee6914519167850a5e5a2b90ef557bba1653",
+    "preuzmi_vreme.py": "93c27fc93315f3f217b78d28700e98e349bdd2f8adf240fc563b91abf3a8abcd",
+    "vreme_januar_2024.csv": "0e0ed3b99390803aaf4336aa2ff9b20884df3ace29d04663ef666ca44543eb8e",
+    "vreme_januar_2024.parquet": "39bba91965eb2af06af1c1c42feb28128bbff1dbc1b9e3739d1ad0d3ac915b92",
+    "zone_dostave.csv": "a6c2177b816b7e87fa0d0d3ce8d810ea92d284e062709a6242c5dc4469c1e7f4",
+    "zone_dostave_v2.csv": "e0618125a6d301f1f3b844ed3f1d91df68d812e21e2031da18b12a0a6fa9eff0"
+  }
+}
