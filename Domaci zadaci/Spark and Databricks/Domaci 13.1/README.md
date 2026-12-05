@@ -1,7 +1,7 @@
 # Medallion Arhitektura plan  
 ## Slojevi Medallion Arhitekture detaljno objasnjeni
 ### Bronze sloj  
-    - Svi fajlovi koje ucitavamo nalaze se u Catalog-u: workspace / Schema: source / Volumes: Folder: sirovi_fajlovi / Folder: dnevno. Ovde se nalaze .csv sirovi fajlovi od dostava, jedan fajl predstavlja dostave za taj jedan odredjeni dan (svaki fajl u nazivu ima datum).  
+    - Svi fajlovi koje ucitavamo nalaze se u Catalog-u: workspace / Schema: source / Volumes: sirovi_fajlovi / Folder: dnevno. Ovde se nalaze .csv sirovi fajlovi od dostava, jedan fajl predstavlja dostave za taj jedan odredjeni dan (svaki fajl u nazivu ima datum).  
     - Od ovih fajlova iz Foldera: dnevno kreiramo tabelu dostave_bronze sa jos dve dodatne kolone:  
         1. izvorni_fajl - ovde ubacujemo ime fajla iz kojeg su dobijeni podaci u tabeli  
         2. ucitano_u - timestamp kada su podaci ucitani u tabelu  
