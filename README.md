@@ -32,6 +32,7 @@
      - Folder Domaci 12.1 contains homework from class that is inisde Folder: Nedelja 07 - cas 26  
      - Folder Domaci 13.1 contains homework from class that is inisde Folder: Nedelja 07 - cas 27  
      - Folder Domaci 13.2 contains homework from class that is inisde Folder: Nedelja 07 - cas 28  
+     - Folder Domaci 14.1 contains homework from class that is inisde Folder: Nedelja 08 - cas 29  
 
 ## Folder Predavanja
 This folder contains all work and exercises from live clases.
@@ -168,15 +169,38 @@ This folder contains all work and exercises from live clases.
                 - spark.table, spark.sql
                 - toPandas(), read_files, _metadata
 #### Folder Nedelja 07 - cas 25  
-    Topics that was mentioned in Folder Nedelja 07 - cas 25 are:
-            - Connecting Git with Databricks (pull, commit, push, confilcts)
-            - Databricks types of Compute
-            - Databricks notebooks languages
-            - Differences Pandas between Spark and their DataFrame
-            - Databricks Delta (format type)
+    Topics that was mentioned in Folder Nedelja 07 - cas 25 are:  
+            - Connecting Git with Databricks (pull, commit, push, confilcts)  
+            - Databricks types of Compute  
+            - Databricks notebooks languages  
+            - Differences Pandas between Spark and their DataFrame  
+            - Databricks Delta (format type)  
 #### Folder Nedelja 07 - cas 26  
-    Topics that was mentioned in Folder Nedelja 07 - cas 26 are:
+    Topics that was mentioned in Folder Nedelja 07 - cas 26 are:  
             - Creating of View and TempView  
             - SQL Warehouse settings (Cluster size, Auto stop, Scaling: min/max clusters)  
-            - Delta (Parquet + transaction log)
-            - Databricks commands RESTORE and EXPLAIN
+            - Delta (Parquet + transaction log)  
+            - Databricks commands RESTORE and EXPLAIN  
+#### Folder Nedelja 07 - cas 27  
+    Topics that was mentioned in Folder Nedelja 07 - cas 27 are:
+            - Medallion architecture (Bronze, Silver and Gold):   
+                1. Load raw data and make bronze table.
+                2. Clean data and create new clean tables from bronze tables.
+                3. Creating gold tables for reporting from silver tables.
+            - Databricks rable versions from history and restore to specific version  
+            - Idempotent merging
+            - Databricks Liquid clustering
+            - Databricks housekeeping operations VACUUM and OPTIMIZE
+#### Folder Nedelja 07 - cas 28  
+    Topics that was mentioned in Folder Nedelja 07 - cas 28 are:
+            - Alert in Databricks (creating and managing)   
+#### Folder Nedelja 08 - cas 29  
+    Topics that was mentioned in Folder Nedelja 08 - cas 29 are:
+            - Creating Jobs in Databricks:
+                1. Creating job and setting global settings for job (schedules & triggers, job notifications, permissions, compute etc)
+                2. Creating tasks (type, source, path, compute, depends on, notifications, retries, metric thresholds) and chaining tasks together inside of a job  
+                3. Job run history and checking execution of jobs (graph, timeline, runs)
+            - Creating Dashboards in Databricks:
+                1. Importing data to dashboard from tables and by SQL dataset
+                2. Creating new pages on dashboard
+                3. Creating different type of charts and filters (global and local) on dashboards
