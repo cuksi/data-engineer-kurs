@@ -1,0 +1,21 @@
+spoj = df.join(
+    zone,
+    df.dropoff_location_id == zone.location_id
+)
+
+print("Ukupan broj dostava:", spoj.count())
+
+skupе = spoj.filter(
+    F.col("delivery_fee") +
+    F.col("handling_fee") +
+    F.col("extra_fee") > 800
+)
+
+print("Broj skupih dostava:", skupe.count())
+
+for red in skupe.collect():
+    print(
+        red["region"],
+        red["delivery_id"],
+        red["delivery_fee"]
+    )
