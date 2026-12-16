@@ -33,6 +33,11 @@
      - Folder Domaci 13.1 contains homework from class that is inisde Folder: Nedelja 07 - cas 27  
      - Folder Domaci 13.2 contains homework from class that is inisde Folder: Nedelja 07 - cas 28  
      - Folder Domaci 14.1 contains homework from class that is inisde Folder: Nedelja 08 - cas 29  
+     - Folder Domaci 14.2 contains homework from class that is inisde Folder: Nedelja 08 - cas 30  
+     - Folder Domaci 15.1 contains homework from class that is inisde Folder: Nedelja 08 - cas 31  
+     - Folder Domaci 15.2 contains homework from class that is inisde Folder: Nedelja 08 - cas 32  
+     - Folder Domaci 16.1 contains homework from class that is inisde Folder: Nedelja 09 - cas 33  
+     - Folder Domaci 16.2 contains homework from class that is inisde Folder: Nedelja 09 - cas 34  
 
 ## Folder Predavanja
 This folder contains all work and exercises from live clases.
@@ -196,7 +201,7 @@ This folder contains all work and exercises from live clases.
             - Alert in Databricks (creating and managing)   
 #### Folder Nedelja 08 - cas 29  
     Topics that was mentioned in Folder Nedelja 08 - cas 29 are:
-            - Creating Jobs in Databricks:
+            - Creating Jobs in Databricks:  
                 1. Creating job and setting global settings for job (schedules & triggers, job notifications, permissions, compute etc)
                 2. Creating tasks (type, source, path, compute, depends on, notifications, retries, metric thresholds) and chaining tasks together inside of a job  
                 3. Job run history and checking execution of jobs (graph, timeline, runs)
@@ -204,3 +209,32 @@ This folder contains all work and exercises from live clases.
                 1. Importing data to dashboard from tables and by SQL dataset
                 2. Creating new pages on dashboard
                 3. Creating different type of charts and filters (global and local) on dashboards
+#### Folder Nedelja 08 - cas 30  
+    Topics that was mentioned in Folder Nedelja 08 - cas 30 are:
+            - Spark engine, how it works:
+                1. Driver, Worker, Executor
+                2. Task, Task slots, partitions
+                3. What is action and what is transformation (lazines of Spark)
+                4. Query profile
+#### Folder Nedelja 08 - cas 31  
+    Topics that was mentioned in Folder Nedelja 08 - cas 31 are:
+            - Spark engine (continue from previous class):  
+                1. Job
+                2. Stage
+                3. Shuffle
+                4. Plan of execution
+                5. cache method 
+#### Folder Nedelja 08 - cas 32  
+    Topics that was mentioned in Folder Nedelja 08 - cas 32 are:
+            - Demo of Spark UI  
+            - Temp view in Python and SQL
+#### Folder Nedelja 09 - cas 33  
+    Topics that was mentioned in Folder Nedelja 09 - cas 33 are:
+            - User Defined Function (UDF) in Spark  
+            - repartition and coalesce difference and how it works
+            - Faster Merge when using date
+#### Folder Nedelja 09 - cas 34  
+    Topics that was mentioned in Folder Nedelja 09 - cas 34 are:
+            - Dimension modeling
+            - From process to model step by step
+            - Streaming in Databricks (continus update of data)  
