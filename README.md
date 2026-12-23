@@ -240,3 +240,16 @@ This folder contains all work and exercises from live clases.
             - Dimension modeling
             - From process to model step by step
             - Streaming in Databricks (continus update of data)  
+### dbt Studio  
+#### Folder Nedelja 09 - cas 36  
+    Topics that was mentioned in Folder Nedelja 09 - cas 36 are:
+            - Connecting dbt Studio with DataBricks  
+            - dbt Fundamentals (Models, Sources)
+            - dbt materialization (table, view) global and local
+            - dbt Lineage
+#### Folder Nedelja 10 - cas 37  
+    Topics that was mentioned in Folder Nedelja 10 - cas 37 are:
+            - dbt materilization incrimental (ephemeral, incremental)
+            - dbt packages installation
+            - dbt freshness
+            - dbt documentation
