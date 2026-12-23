@@ -38,6 +38,8 @@
      - Folder Domaci 15.2 contains homework from class that is inisde Folder: Nedelja 08 - cas 32  
      - Folder Domaci 16.1 contains homework from class that is inisde Folder: Nedelja 09 - cas 33  
      - Folder Domaci 16.2 contains homework from class that is inisde Folder: Nedelja 09 - cas 34  
+  ### Spark and Databricks platform homework
+     - Folder Domaci 17.1 contains homework from class that is inisde Folder: Nedelja 10 - cas 37 
 
 ## Folder Predavanja
 This folder contains all work and exercises from live clases.
