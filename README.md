@@ -38,8 +38,9 @@
      - Folder Domaci 15.2 contains homework from class that is inisde Folder: Nedelja 08 - cas 32  
      - Folder Domaci 16.1 contains homework from class that is inisde Folder: Nedelja 09 - cas 33  
      - Folder Domaci 16.2 contains homework from class that is inisde Folder: Nedelja 09 - cas 34  
-  ### Spark and Databricks platform homework
-     - Folder Domaci 17.1 contains homework from class that is inisde Folder: Nedelja 10 - cas 37 
+  ### Spark and dbt Studio
+     - Folder Domaci 17.1 contains homework from class that is inisde Folder: Nedelja 10 - cas 37  
+     - Folder Domaci 17.2 contains homework from class that is inisde Folder: Nedelja 10 - cas 38  
 
 ## Folder Predavanja
 This folder contains all work and exercises from live clases.
@@ -252,4 +253,9 @@ This folder contains all work and exercises from live clases.
             - dbt materilization incrimental (ephemeral, incremental)
             - dbt packages installation
             - dbt freshness
+#### Folder Nedelja 10 - cas 38  
+    Topics that was mentioned in Folder Nedelja 10 - cas 38 are:
+            - dbt materilization incrimental (more examples)
+            - dby Jinja
+            - dbt tests
             - dbt documentation
