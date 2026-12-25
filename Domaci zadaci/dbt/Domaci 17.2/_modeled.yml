@@ -1,0 +1,73 @@
+version: 2
+
+models:
+  - name: fact_dostave
+    description: 'Proba da li radi'
+    columns:
+      - name: kasni
+        description: '1 ako je dostava trajala duže nego što služba obećava, inače 0'
+      - name: trajanje_min
+        description: 'Koliko je dostava trajala, u minutima'
+      - name: sluzba_key
+        description: 'Kurirska služba; spaja se sa dim_kurirska_sluzba.sluzba_key'
+        data_tests:
+          - not_null
+
+  - name: fact_mesecne_dostave_po_zoni
+    description: '{{doc("fact_mesecne_dostave_po_zoni_description")}}'
+    columns:
+      - name: mesec_key
+        description: 'Unique key i Primary key'
+      - name: zona_key
+        description: 'Unique key i Primary key'
+      - name: broj_dostava
+        description: 'ukupan broj dostava'
+      - name: ukupna_udaljenost_km
+        description: 'Zbir predjenih kilometara, jedinica mere km.'
+      - name: prosecna_udaljenost_km
+        description: 'prosečna udaljenost, zaokružena na dve decimale, jedinica mere km.'
+
+  - name: agg_dostave_po_nacinu_placanja
+    description: 'Jedan red predstavlja jedan način plaćanja sa ukupnim brojem dostava, prosecnom vrednoscu dostave i udeo nacina placanja u ukupnom broj.'
+    columns:
+      - name: payment_type
+        description: 'Nacini plcanja.'
+      - name: broj_dostava
+        description: 'Ukupan broj dostava, po nacinu placanja.'
+      - name: ukupna_vrednost
+        description: 'Ukupna vrednost svih paketa, po nacinu placanja, jedinica mere RSD.'
+      - name: prosecna_vrednost_dostave
+        description: 'Prosecna vrednost paketa, po nacinu placanja, jedinica mere RSD.'
+      - name: procenat_u_ukupnom_broju
+        description: 'Udeo nacina placanja od ukupnog broja svih nacina plcanja.'
+
+  - name: agg_vrednost_po_sluzbi
+    description: 'Jedan red predstavlja jednu kurirsku službu, sa ukupnim brojem dostava i broj dostava za tri zone (1,2,3).'
+    columns:
+      - name: naziv
+        description: 'Naziv kurirske sluzbe.'
+      - name: broj_dostava
+        description: 'Ukupan broj svih dostava po kuriskoj sluzbi.'
+      - name: ukupan_naplacen_iznos_dostave
+        description: 'Ukupan iznos naplaćen za sve dostave po kuriskoj sluzbi, jedinca mere RSD.'
+      - name: zona_1
+        description: '{{doc("zona_description")}}'
+      - name: zona_2
+        description: '{{doc("zona_description")}}'
+      - name: zona_3
+        description: '{{doc("zona_description")}}'
+
+  - name: agg_dostave_po_zoni
+    description: '{{doc("agg_dostave_po_zoni_description")}}'
+    columns:
+      - name: zona_key
+        description: 'Primary key'
+      - name: broj_dostava
+        description: 'Ukupan broj dostava za zonu.'
+      - name: prosecna_vrednost_dostave
+        description: 'Prosecna vrednost dostave po zoni, jedinca mere RSD.'
+      - name: prosecno_trajanje_min
+        description: 'Prosecno trajanje dostave po zoni, jedinica mere min.'
+          
+          
+    
